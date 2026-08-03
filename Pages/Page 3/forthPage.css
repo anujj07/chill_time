@@ -92,3 +92,19 @@ a{
     text-decoration: none;
     color: black;
 }
+
+@media (max-width: 600px) {
+    body { min-height: 100dvh; }
+    h1 { margin-top: 1.5rem; padding-inline: 1rem; text-align: center; font-size: clamp(1.6rem, 8vw, 2.2rem); }
+    img { height: min(38vh, 260px); max-width: 70vw; object-fit: contain; top: 43%; }
+    .buttons { margin-top: 21rem; padding-top: 0; gap: 3rem; font-size: 1.1rem; }
+    .romantic1, .romantic2, .romantic3, .romantic4, .romantic5, .romantic6, .romantic7 { font-size: 0.75rem; }
+    .romantic1 { top: 9%; left: 78%; }
+    .romantic2 { top: 18%; left: 20%; }
+    .romantic3 { top: 31%; left: 78%; }
+    .romantic4 { top: 45%; left: 18%; }
+    .romantic5 { top: 70%; left: 78%; }
+    .romantic6 { top: 70%; left: 19%; }
+    .romantic7 { top: 84%; left: 50%; }
+    .watermark { width: calc(100% - 2rem); top: auto; bottom: 0.7rem; left: 50%; transform: translateX(-50%); text-align: center; }
+}

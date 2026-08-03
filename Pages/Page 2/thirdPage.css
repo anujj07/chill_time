@@ -36,3 +36,9 @@ a{
     text-decoration: none;
     color: black;
 }
+
+@media (max-width: 600px) {
+    .center { width: calc(100% - 2rem); text-align: center; }
+    .btn { font-size: 1rem; max-width: 100%; white-space: normal; }
+    .watermark { width: calc(100% - 2rem); top: auto; bottom: 0.9rem; left: 50%; transform: translateX(-50%); text-align: center; }
+}
